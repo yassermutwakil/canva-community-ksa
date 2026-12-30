@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated": "2026-12-30T13:56:20.646Z",
+  "updated": "2026-12-30T14:01:10.150Z",
   "events": [
     {
       "slug": "branding",
@@ -525,7 +525,7 @@
       },
       "shots": [
         {
-          "img": "assets/cwt-1.jpg",
+          "img": "uploads/dsc-0294-mya7cjbt.jpg",
           "wide": false,
           "cap": {
             "en": "On stage at a Canva World Tour stop",
@@ -541,7 +541,7 @@
           }
         },
         {
-          "img": "assets/cwt-2.jpg",
+          "img": "uploads/dsc01880-mya79a7a.jpg",
           "wide": false,
           "cap": {
             "en": "Canva World Tour, around the world",
@@ -549,7 +549,7 @@
           }
         },
         {
-          "img": "assets/cwt-4.jpg",
+          "img": "uploads/118f9e20-249c-41b4-b478-9885cba6140b-mya79ta6.png",
           "wide": false,
           "cap": {
             "en": "A full house at a tour session",
@@ -557,7 +557,7 @@
           }
         },
         {
-          "img": "assets/cwt-5.jpg",
+          "img": "uploads/dsc-2027-mya7b6r3.jpg",
           "wide": false,
           "cap": {
             "en": "Meeting the community",
