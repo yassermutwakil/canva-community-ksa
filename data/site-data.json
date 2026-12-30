@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated": "2026-11-18T22:38:12.830Z",
+  "updated": "2026-12-30T13:51:32.497Z",
   "events": [
     {
       "slug": "branding",
@@ -358,5 +358,620 @@
       "register": "https://lu.ma/36tt6ifu"
     }
   ],
+  "site": {
+    "hero": {
+      "badge": {
+        "en": "First time in Saudi Arabia",
+        "ar": "لأول مرة في السعودية"
+      },
+      "note": {
+        "en": "Free to attend. Seats are limited.",
+        "ar": "الحضور مجاني والمقاعد محدودة."
+      },
+      "titleA": {
+        "en": "Design better,",
+        "ar": "صمّم أفضل،"
+      },
+      "titleHi": {
+        "en": "together",
+        "ar": "معًا"
+      },
+      "titleRest": {
+        "en": "The Canva community of Saudi Arabia.",
+        "ar": "مجتمع Canva في السعودية."
+      },
+      "lede": {
+        "en": "Canva World Tour comes to Saudi Arabia for the first time, hosted by us at Canva Community Saudi Arabia. Three free sessions this November: build your brand, run your business with Canva, and create campaigns that sell.",
+        "ar": "لأول مرة في السعودية، Canva World Tour بتنظيمنا في مجتمع Canva بالسعودية. ثلاثة لقاءات مجانية في نوفمبر: ابنِ براندك، وشغّل مشروعك مع Canva، واصنع حملات تبيع."
+      },
+      "ctaEvents": {
+        "en": "See the 3 sessions",
+        "ar": "شوف اللقاءات الثلاثة"
+      },
+      "ctaCommunity": {
+        "en": "Meet the community",
+        "ar": "تعرّف على المجتمع"
+      },
+      "dates": {
+        "en": "21 Nov online, then 27 and 30 Nov in person in Jeddah.",
+        "ar": "21 نوفمبر أونلاين، ثم 27 و30 نوفمبر حضوريًا في جدة."
+      },
+      "slides": [
+        {
+          "en": "Learn one Canva skill in a session, and use it the same week.",
+          "ar": "تعلّم مهارة واحدة في Canva خلال جلسة، واستخدمها في الأسبوع نفسه."
+        },
+        {
+          "en": "Meet founders, marketers and designers who solve the same problems you do.",
+          "ar": "تعرّف على رواد أعمال ومسوّقين ومصممين يواجهون نفس تحدياتك."
+        },
+        {
+          "en": "Share your work, get honest feedback, and leave with a better version.",
+          "ar": "شارك عملك، واحصل على ملاحظات صادقة، واخرج بنسخة أفضل."
+        }
+      ]
+    },
+    "stats": [
+      {
+        "n": "events",
+        "k": {
+          "en": "Sessions this November",
+          "ar": "لقاءات في نوفمبر"
+        },
+        "t": {
+          "en": "One online, two in person in Jeddah.",
+          "ar": "واحد أونلاين، واثنين حضوري في جدة."
+        }
+      },
+      {
+        "n": "venues",
+        "k": {
+          "en": "Venues in Jeddah",
+          "ar": "أماكن في جدة"
+        },
+        "t": {
+          "en": "Wadi Jeddah Innovation Complex and Al Zahran Business Center.",
+          "ar": "مجمع وادي جدة للابتكار ومركز الزهران للأعمال."
+        }
+      },
+      {
+        "n": "3",
+        "k": {
+          "en": "Months of Canva Pro, free",
+          "ar": "شهور Canva Pro مجانًا"
+        },
+        "t": {
+          "en": "For every attendee, plus gifts from Canva.",
+          "ar": "لكل الحضور، ومعها هدايا من Canva."
+        }
+      }
+    ],
+    "ksa": {
+      "eyebrow": {
+        "en": "Canva Community Saudi Arabia",
+        "ar": "مجتمع Canva في السعودية"
+      },
+      "title": {
+        "en": "From our meetups in",
+        "ar": "من لقاءات مجتمعنا في"
+      },
+      "titleAccent": {
+        "en": "Jeddah.",
+        "ar": "جدة."
+      },
+      "text": {
+        "en": "Workshops and meetups that brought together designers, business owners and people curious about Canva in Jeddah, to learn, make and get to know each other.",
+        "ar": "ورش ولقاءات جمعت مصممين ورواد أعمال ومهتمين بمنصة Canva في جدة، نتعلّم فيها ونطبّق ونتعرّف على بعض."
+      },
+      "cta": {
+        "en": "See more on Instagram",
+        "ar": "شوف المزيد على إنستقرام"
+      },
+      "shots": [
+        {
+          "img": "uploads/dsc-0331-mya6x89c.jpg",
+          "wide": true,
+          "cap": {
+            "en": "A hands-on table at a Jeddah meetup",
+            "ar": "طاولة تطبيق عملي في لقاء بجدة"
+          }
+        },
+        {
+          "img": "uploads/6fe0bdf4-d447-41f9-9cf7-72cce827e955-mya6xjnt.png",
+          "wide": false,
+          "cap": {
+            "en": "The room during a live session",
+            "ar": "القاعة أثناء جلسة مباشرة"
+          }
+        },
+        {
+          "img": "uploads/dsc-0195-mya6y47f.jpg",
+          "wide": false,
+          "cap": {
+            "en": "Everyone, at the end of the day",
+            "ar": "صورة الجميع في ختام اليوم"
+          }
+        },
+        {
+          "img": "uploads/dsc-0397-mya7144o.jpg",
+          "wide": true,
+          "cap": {
+            "en": "The team behind the session",
+            "ar": "الفريق خلف اللقاء"
+          }
+        }
+      ]
+    },
+    "cwt": {
+      "eyebrow": {
+        "en": "Canva World Tour",
+        "ar": "Canva World Tour"
+      },
+      "title": {
+        "en": "The tour, around",
+        "ar": "الجولة، حول"
+      },
+      "titleAccent": {
+        "en": "the world.",
+        "ar": "العالم."
+      },
+      "text": {
+        "en": "Canva World Tour travels the world, bringing together creators, entrepreneurs and teams in hands-on sessions. This year it reaches Saudi Arabia for the first time, through the Jeddah stop hosted by the community.",
+        "ar": "جولة Canva World Tour تجوب العالم، وتجمع المبدعين ورواد الأعمال وفرق العمل في فعاليات تعليمية وتفاعلية. وهذا العام تصل للمرة الأولى إلى المملكة العربية السعودية عبر محطة جدة، التي يقيمها مجتمع Canva في المملكة."
+      },
+      "note": {
+        "en": "Photos from Canva World Tour stops around the world.",
+        "ar": "صور من محطات Canva World Tour حول العالم."
+      },
+      "shots": [
+        {
+          "img": "assets/cwt-1.jpg",
+          "wide": false,
+          "cap": {
+            "en": "On stage at a Canva World Tour stop",
+            "ar": "على المسرح في إحدى محطات Canva World Tour"
+          }
+        },
+        {
+          "img": "assets/cwt-3.jpg",
+          "wide": false,
+          "cap": {
+            "en": "The Canva stand between sessions",
+            "ar": "ركن Canva بين الجلسات"
+          }
+        },
+        {
+          "img": "assets/cwt-2.jpg",
+          "wide": false,
+          "cap": {
+            "en": "Canva World Tour, around the world",
+            "ar": "Canva World Tour حول العالم"
+          }
+        },
+        {
+          "img": "assets/cwt-4.jpg",
+          "wide": false,
+          "cap": {
+            "en": "A full house at a tour session",
+            "ar": "قاعة ممتلئة في إحدى جلسات الجولة"
+          }
+        },
+        {
+          "img": "assets/cwt-5.jpg",
+          "wide": false,
+          "cap": {
+            "en": "Meeting the community",
+            "ar": "لقاء مع أعضاء المجتمع"
+          }
+        }
+      ]
+    },
+    "instagram": {
+      "heading": {
+        "en": "Recent posts from",
+        "ar": "أحدث المنشورات من"
+      },
+      "posts": [
+        {
+          "img": "assets/ig-1.jpg",
+          "link": "https://www.instagram.com/canvacommunitysa/p/Df5bJvFAsme/",
+          "date": "18 Nov 2026"
+        },
+        {
+          "img": "assets/ig-3.jpg",
+          "link": "https://www.instagram.com/canvacommunitysa/p/Df2TmH_iKxd/",
+          "date": "17 Nov 2026"
+        },
+        {
+          "img": "assets/ig-5.jpg",
+          "link": "https://www.instagram.com/canvacommunitysa/reel/DfvE4v5Cwgc/",
+          "date": "14 Nov 2026"
+        },
+        {
+          "img": "assets/ig-6.jpg",
+          "link": "https://www.instagram.com/canvacommunitysa/reel/DfkVFsQiDOD/",
+          "date": "10 Nov 2026"
+        },
+        {
+          "img": "assets/ig-7.jpg",
+          "link": "https://www.instagram.com/canvacommunitysa/reel/DfQLWe2Cn7n/",
+          "date": "2 Nov 2026"
+        },
+        {
+          "img": "assets/ig-8.jpg",
+          "link": "https://www.instagram.com/canvacommunitysa/reel/DfAnLGIRLMj/",
+          "date": "27 Oct 2026"
+        }
+      ]
+    },
+    "speakers": [
+      {
+        "name": {
+          "en": "Yasser Mutwakil",
+          "ar": "ياسر متوكل"
+        },
+        "co": {
+          "en": "Canva Community Saudi Arabia",
+          "ar": "مجتمع Canva بالسعودية"
+        },
+        "role": {
+          "en": "First Canva Community Ambassador in Saudi Arabia · Host",
+          "ar": "أول سفير لمجتمع Canva في السعودية · المضيف"
+        },
+        "photo": "assets/host.jpg",
+        "mono": "YM",
+        "bg": "#46b7c3",
+        "badge": {
+          "en": "Host",
+          "ar": "المضيف"
+        },
+        "tba": false,
+        "link": "community"
+      },
+      {
+        "name": {
+          "en": "To be announced",
+          "ar": "يُعلن قريبًا"
+        },
+        "co": {
+          "en": "Canva for Business · 27 Nov",
+          "ar": "Canva for Business · 27 نوفمبر"
+        },
+        "role": {
+          "en": "Guest speaker",
+          "ar": "متحدث ضيف"
+        },
+        "bg": "#3f86e8",
+        "tba": true,
+        "link": "event-business"
+      },
+      {
+        "name": {
+          "en": "To be announced",
+          "ar": "يُعلن قريبًا"
+        },
+        "co": {
+          "en": "Campaigns That Hit · 30 Nov",
+          "ar": "Campaigns That Hit · 30 نوفمبر"
+        },
+        "role": {
+          "en": "Guest speaker",
+          "ar": "متحدث ضيف"
+        },
+        "bg": "#ff6105",
+        "tba": true,
+        "link": "event-campaign"
+      },
+      {
+        "name": {
+          "en": "Your talk here?",
+          "ar": "جلستك هنا؟"
+        },
+        "co": {
+          "en": "Call for speakers",
+          "ar": "دعوة للمتحدثين"
+        },
+        "role": {
+          "en": "30 minutes on stage at a Jeddah meetup",
+          "ar": "30 دقيقة على المسرح في أحد لقاءات جدة"
+        },
+        "mono": "+",
+        "bg": "#8b3dff",
+        "tba": false,
+        "link": "speakers"
+      }
+    ],
+    "venues": [
+      {
+        "name": {
+          "en": "Wadi Jeddah Innovation Complex",
+          "ar": "مجمع وادي جدة للابتكار"
+        },
+        "k": {
+          "en": "Venue · 27 Nov",
+          "ar": "مكان اللقاء · 27 نوفمبر"
+        },
+        "bg": "#efe5d3",
+        "logo": "wadi"
+      }
+    ],
+    "teams": [
+      {
+        "name": {
+          "en": "Logistics",
+          "ar": "اللوجستيات"
+        },
+        "color": "#f46a1f",
+        "text": {
+          "en": "Volunteers: catering, sponsors, suppliers and venue tech.",
+          "ar": "متطوعون: الضيافة والرعاة والموردون وتجهيزات المكان."
+        }
+      },
+      {
+        "name": {
+          "en": "Organization",
+          "ar": "التنظيم"
+        },
+        "color": "#d946d0",
+        "text": {
+          "en": "Volunteers: registration, check-in, backstage, VIP guests and photography.",
+          "ar": "متطوعون: التسجيل والدخول والكواليس وكبار الضيوف والتصوير."
+        }
+      },
+      {
+        "name": {
+          "en": "Design and content",
+          "ar": "التصميم والمحتوى"
+        },
+        "color": "#f0524f",
+        "text": {
+          "en": "Core team: event visuals, posts and presentations.",
+          "ar": "الفريق الأساسي: تصاميم الفعاليات والمنشورات والعروض."
+        }
+      },
+      {
+        "name": {
+          "en": "Speakers",
+          "ar": "المتحدثون"
+        },
+        "color": "#2f7cf6",
+        "text": {
+          "en": "Core team: finding, preparing and hosting our guest speakers.",
+          "ar": "الفريق الأساسي: اختيار المتحدثين وتجهيزهم واستضافتهم."
+        }
+      }
+    ],
+    "values": [
+      {
+        "name": {
+          "en": "People first",
+          "ar": "الناس أولًا"
+        },
+        "text": {
+          "en": "Every session puts real members and their work at the centre.",
+          "ar": "كل جلسة تضع الأعضاء وأعمالهم في المركز."
+        }
+      },
+      {
+        "name": {
+          "en": "Learn by making",
+          "ar": "التعلّم بالصنع"
+        },
+        "text": {
+          "en": "Less slides, more hands on the editor. You leave with a file, not just notes.",
+          "ar": "عروض أقل وتطبيق أكثر داخل المحرّر. تخرج بملف، لا بملاحظات فقط."
+        }
+      },
+      {
+        "name": {
+          "en": "Arabic and English, side by side",
+          "ar": "العربية والإنجليزية جنبًا إلى جنب"
+        },
+        "text": {
+          "en": "Sessions run in Arabic. Posts and this site work in both languages.",
+          "ar": "اللقاءات بالعربي، والمنشورات وهذا الموقع باللغتين."
+        }
+      },
+      {
+        "name": {
+          "en": "Made together",
+          "ar": "نصنعه معًا"
+        },
+        "text": {
+          "en": "Volunteers run every event, from the first poster to the last chair.",
+          "ar": "المتطوعون يديرون كل فعالية، من أول ملصق حتى آخر كرسي."
+        }
+      }
+    ],
+    "partners": {
+      "eyebrow": {
+        "en": "Partner packages",
+        "ar": "باقات الرعاية"
+      },
+      "title": {
+        "en": "Put your brand in the",
+        "ar": "خلّ براندك في"
+      },
+      "titleAccent": {
+        "en": "room.",
+        "ar": "القاعة."
+      },
+      "intro": {
+        "en": "Four partners per meetup, local Saudi brands only, in a room of about 100 business owners, marketers and creators. Partners cover the costs so the sessions stay free.",
+        "ar": "أربعة شركاء لكل لقاء، علامات سعودية محلية فقط، في قاعة فيها قرابة 100 من أصحاب الأعمال والمسوّقين وصنّاع المحتوى. الشركاء يغطون التكاليف عشان تبقى اللقاءات مجانية."
+      },
+      "currency": "SAR",
+      "cta": {
+        "en": "Talk to us on WhatsApp",
+        "ar": "كلّمنا على واتساب"
+      },
+      "base": [
+        {
+          "en": "A booth, 1.5 × 1.5 m, fitted out by you",
+          "ar": "ركن بمساحة 1.5 × 1.5 م، تجهّزه بنفسك"
+        },
+        {
+          "en": "Market your product on site, face to face",
+          "ar": "تسويق منتجك في الموقع، وجهًا لوجه"
+        },
+        {
+          "en": "Hand out samples, coupons and flyers",
+          "ar": "توزيع عينات وكوبونات ومطويات"
+        },
+        {
+          "en": "A story mention on event day",
+          "ar": "ذكر لكم في ستوري يوم الفعالية"
+        }
+      ],
+      "more": [
+        {
+          "en": "Your logo on the printed material",
+          "ar": "شعاركم على المواد المطبوعة"
+        },
+        {
+          "en": "Your logo on our social accounts",
+          "ar": "شعاركم على حساباتنا في التواصل"
+        },
+        {
+          "en": "A mention from the stage during the event",
+          "ar": "تنويه بكم من المسرح خلال الفعالية"
+        },
+        {
+          "en": "Priority on where your booth sits",
+          "ar": "أولوية في اختيار موقع الركن"
+        },
+        {
+          "en": "Your logo on the event screen",
+          "ar": "شعاركم على شاشة الفعالية"
+        },
+        {
+          "en": "Professional photos of your booth",
+          "ar": "صور احترافية لركنكم"
+        }
+      ],
+      "tier1": {
+        "label": {
+          "en": "Display",
+          "ar": "باقة العرض"
+        },
+        "price": "750"
+      },
+      "tier2": {
+        "label": {
+          "en": "Partner",
+          "ar": "باقة الشريك"
+        },
+        "price": "1,450",
+        "note": {
+          "en": "A feature on Canva Arabia is possible, not guaranteed.",
+          "ar": "احتمال الظهور على Canva Arabia وارد، وغير مضمون."
+        }
+      },
+      "footnote": {
+        "en": "One package covers one meetup. Booths are fitted out by the partner. Tell us what you have in mind and we will put it together with you.",
+        "ar": "الباقة الواحدة تغطي لقاء واحد، والركن يجهّزه الشريك. قل لنا ايش في بالك ونرتبها معك."
+      }
+    },
+    "faq": [
+      {
+        "q": {
+          "en": "Who can attend?",
+          "ar": "من يقدر يحضر؟"
+        },
+        "a": {
+          "en": "Business owners, entrepreneurs, marketers, designers, freelancers and content creators. Beginners are welcome. In-person meetups are for ages 14 and up.",
+          "ar": "أصحاب الأعمال ورواد المشاريع والمسوّقون والمصممون والمستقلون وصنّاع المحتوى. المبتدئون مرحّب بهم. اللقاءات الحضورية لعمر 14 سنة فما فوق."
+        }
+      },
+      {
+        "q": {
+          "en": "Do I need Canva Pro?",
+          "ar": "هل أحتاج Canva Pro؟"
+        },
+        "a": {
+          "en": "No. A free Canva account is enough, and every attendee gets 3 months of Canva Pro, free.",
+          "ar": "لا. حساب Canva المجاني يكفي، وكل الحضور يحصلون على اشتراك Canva Pro مجاني لـ 3 شهور."
+        }
+      },
+      {
+        "q": {
+          "en": "How much does it cost?",
+          "ar": "كم التكلفة؟"
+        },
+        "a": {
+          "en": "Nothing. Every session is free, but seats are limited, so register early on Luma. For Branding for Elites, registrations are reviewed and selected guests get the joining link by email.",
+          "ar": "ولا شيء. كل اللقاءات مجانية، لكن المقاعد محدودة، فسجّل بدري على Luma. في Branding for Elites يمر التسجيل بترشيح، ويصل المقبولين رابط اللقاء على البريد الإلكتروني."
+        }
+      },
+      {
+        "q": {
+          "en": "Can I bring a friend?",
+          "ar": "أقدر أجيب معي أحد؟"
+        },
+        "a": {
+          "en": "Entry is for registered guests only, so ask your friend to register on Luma too.",
+          "ar": "الدخول للمسجّلين فقط، فخلّ صاحبك يسجّل على Luma هو بعد."
+        }
+      },
+      {
+        "q": {
+          "en": "Which language are sessions in?",
+          "ar": "بأي لغة اللقاءات؟"
+        },
+        "a": {
+          "en": "Arabic. Canva feature names stay in English, the way they appear in the editor.",
+          "ar": "بالعربي، وأسماء ميزات Canva تبقى بالإنجليزي مثل ما تظهر في المحرّر."
+        }
+      },
+      {
+        "q": {
+          "en": "Can I speak or partner with you?",
+          "ar": "أقدر أكون متحدث أو شريك؟"
+        },
+        "a": {
+          "en": "Yes. Each Jeddah meetup has a 30-minute guest speaker slot, and partners are highlighted in the community. Message us on Instagram @canvacommunitysa.",
+          "ar": "أكيد. كل لقاء في جدة فيه 30 دقيقة لمتحدث ضيف، والشركاء نبرزهم في المجتمع. راسلنا على إنستقرام @canvacommunitysa."
+        }
+      }
+    ],
+    "contact": {
+      "instagram": "https://www.instagram.com/canvacommunitysa/",
+      "igHandle": "@canvacommunitysa",
+      "linkedin": "https://www.linkedin.com/company/canvacommunitysa",
+      "luma": "https://lu.ma/user/canvasa",
+      "whatsapp": "https://wa.me/966553601949",
+      "whatsappLabel": "055 360 1949",
+      "place": {
+        "en": "Jeddah, Saudi Arabia",
+        "ar": "جدة، المملكة العربية السعودية"
+      }
+    },
+    "footer": {
+      "madeIn": {
+        "en": "Made in Jeddah",
+        "ar": "صُنع في جدة"
+      },
+      "closingTitle": {
+        "en": "See you in Jeddah.",
+        "ar": "نلقاكم في جدة."
+      },
+      "closingText": {
+        "en": "Pick a session, save your seat on Luma, and make something together.",
+        "ar": "اختر لقاءك، واحجز مقعدك على Luma، ولنصمّم شيئًا معًا."
+      },
+      "closingCta": {
+        "en": "Find your next event",
+        "ar": "اختر فعاليتك القادمة"
+      },
+      "about": {
+        "en": "A creative community for Canva users in Saudi Arabia, one of Canva’s communities around the world, working under Canva’s supervision and brand guidelines. Run by volunteers.",
+        "ar": "مجتمع إبداعي لمستخدمي Canva في السعودية، وأحد مجتمعات Canva حول العالم، يعمل تحت إشراف Canva ووفق إرشادات براندها. يديره متطوعون."
+      },
+      "copyright": {
+        "en": "A community-run program. Canva is a trademark of Canva Pty Ltd.",
+        "ar": "برنامج يديره المجتمع. Canva علامة تجارية لشركة Canva Pty Ltd."
+      }
+    }
+  },
   "articles": []
 }
