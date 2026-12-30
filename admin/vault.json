@@ -1,0 +1,10 @@
+{
+  "v": 1,
+  "kdf": "PBKDF2",
+  "hash": "SHA-512",
+  "iterations": 1200000,
+  "salt": "KiKEWsR4hZ5CtChzy8QVuw==",
+  "iv": "TvCwBfNZW44t4+6y",
+  "box": "Jp7F8C7yH+RBVScnHNvPPcRbDmi6zzTmMXfg2ubyLOQrKLXDYG5NblP4wtFBzFCpmijYprpsvzWdoHxLCXTUQlY5bdZm7If9jVhboxUNifbJatcEIBLfBVFlEMpX8iGT7W2YB3yLrVfDQOeclA==",
+  "set": "2026-12-30T13:47:07.557Z"
+}
