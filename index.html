@@ -1799,7 +1799,11 @@ function cdHTML(e){
 /* ---------- event page ---------- */
 function pageEvent(slug){
   const e = findEv(slug); if (!e) return pageEvents();
-  const sp = SPEAKERS.filter(s => s.events.includes(e.slug));
+  /* A speaker belongs to an event through the card's link (event-<address>); the host,
+     whose card goes to the community page, is on every one. Content saved from the
+     admin portal carries no separate list, so the link is what decides. */
+  const sp = SPEAKERS.filter(s => Array.isArray(s.events) ? s.events.includes(e.slug)
+    : (s.link === 'event-' + e.slug || s.link === 'community'));
   const rel = [...upcoming(), ...tbaEv()].filter(x => x.slug !== e.slug).slice(0,3);
   const reg = e.register ? `<a class="btn btn-primary mag" href="${e.register}" target="_blank" rel="noopener">${e.regNote ? T('Register on Luma','سجّل عبر Luma') : T('Register','سجّل الآن')} ${I.arr}</a>`
                          : `<button class="btn btn-primary mag" type="button" data-toast="${e.start ? T('Registration opens soon. Check back on this page.','التسجيل يفتح قريبًا. عُد إلى هذه الصفحة.') : T('We will announce the date on this page first.','سنعلن الموعد في هذه الصفحة أولًا.')}">${e.start ? T('Register','سجّل الآن') : T('Notify me','أبلغني')} ${I.arr}</button>`;
@@ -2315,9 +2319,17 @@ go(routeOf(), true);
   }
 
   try{
-    const r = await fetch('data/site-data.json', {cache:'no-store'});
-    if (!r.ok) return;
-    const d = await r.json();
+    /* The admin portal's preview: draw the page from the unsaved draft the
+       portal left in this browser, instead of the published file. */
+    let d = null;
+    if (/[?&]cc-preview=1/.test(location.search)) {
+      try { d = JSON.parse(localStorage.getItem('cc-admin-draft') || 'null'); } catch(_) {}
+    }
+    if (!d) {
+      const r = await fetch('data/site-data.json', {cache:'no-store'});
+      if (!r.ok) return;
+      d = await r.json();
+    }
     if (!d) return;
 
     let changed = false;
